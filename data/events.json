@@ -1,40 +1,19 @@
 {
- "generatedAt": "2026-11-24T00:08:15.799Z",
+ "generatedAt": "2026-12-01T02:47:20.608Z",
  "window": {
-  "from": "2026-11-24",
-  "to": "2027-02-24"
+  "from": "2026-12-01",
+  "to": "2027-03-03"
  },
  "sources": [
   {
    "name": "confs.tech",
    "url": "https://github.com/tech-conferences/conference-data",
-   "count": 7,
+   "count": 6,
    "trusted": true
   }
  ],
- "count": 7,
+ "count": 6,
  "events": [
-  {
-   "id": "c-ea447b3755",
-   "title": "AI World Congress",
-   "url": "https://aiconference.london",
-   "org": "aiconference.london",
-   "startDate": "2026-11-25",
-   "endDate": "2026-11-26",
-   "format": "in-person",
-   "city": "London",
-   "country": "U.K.",
-   "region": "Europe",
-   "topics": [
-    "ml"
-   ],
-   "trusted": true,
-   "source": "confs.tech",
-   "cfpUrl": "",
-   "cfpEndDate": "",
-   "price": "unknown",
-   "desc": "AI World Congress — London, U.K.. Listed on the community-reviewed confs.tech dataset."
-  },
   {
    "id": "c-348d5eb9bf",
    "title": "AI Coding Summit Berlin Edition",
