@@ -1,63 +1,19 @@
 {
- "generatedAt": "2026-12-01T02:47:20.608Z",
+ "generatedAt": "2026-12-08T02:24:01.906Z",
  "window": {
-  "from": "2026-12-01",
-  "to": "2027-03-03"
+  "from": "2026-12-08",
+  "to": "2027-03-10"
  },
  "sources": [
   {
    "name": "confs.tech",
    "url": "https://github.com/tech-conferences/conference-data",
-   "count": 6,
+   "count": 5,
    "trusted": true
   }
  ],
- "count": 6,
+ "count": 5,
  "events": [
-  {
-   "id": "c-348d5eb9bf",
-   "title": "AI Coding Summit Berlin Edition",
-   "url": "https://aicodingsummit.com/berlin",
-   "org": "aicodingsummit.com",
-   "startDate": "2026-12-04",
-   "endDate": "2026-12-07",
-   "format": "in-person",
-   "city": "Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "topics": [
-    "coding",
-    "business"
-   ],
-   "trusted": true,
-   "source": "confs.tech",
-   "cfpUrl": "https://gitnation.com/events/ai-coding-summit-berlin/cfp",
-   "cfpEndDate": "2026-08-12",
-   "price": "unknown",
-   "desc": "AI Coding Summit Berlin Edition — Berlin, Germany. Listed on the community-reviewed confs.tech dataset."
-  },
-  {
-   "id": "c-188b98319b",
-   "title": "AICD Summit",
-   "url": "https://aicommunitydays.ai/events/aicd-summit-2026",
-   "org": "aicommunitydays.ai",
-   "startDate": "2026-12-05",
-   "endDate": "2026-12-06",
-   "format": "in-person",
-   "city": "Tunis",
-   "country": "Tunisia",
-   "region": "Global",
-   "topics": [
-    "business",
-    "community"
-   ],
-   "trusted": true,
-   "source": "confs.tech",
-   "cfpUrl": "",
-   "cfpEndDate": "",
-   "price": "unknown",
-   "desc": "AICD Summit — Tunis, Tunisia. Listed on the community-reviewed confs.tech dataset."
-  },
   {
    "id": "c-c69972db19",
    "title": "Great International AI Native Summit (GAINS)",
@@ -141,6 +97,27 @@
    "cfpEndDate": "2027-01-18",
    "price": "unknown",
    "desc": "3rd International Conference on Artificial Intelligence and Data Science — Dubai, United Arab Emirates. Listed on the community-reviewed confs.tech dataset."
+  },
+  {
+   "id": "c-3b48f64765",
+   "title": "Annual Global Summit on Artificial Intelligence and Machine Learning",
+   "url": "https://vividglobalsummits.com/2027/artificial-intelligence",
+   "org": "vividglobalsummits.com",
+   "startDate": "2027-03-08",
+   "endDate": "2027-03-10",
+   "format": "in-person",
+   "city": "Barcelona",
+   "country": "Spain",
+   "region": "Europe",
+   "topics": [
+    "business"
+   ],
+   "trusted": true,
+   "source": "confs.tech",
+   "cfpUrl": "",
+   "cfpEndDate": "",
+   "price": "unknown",
+   "desc": "Annual Global Summit on Artificial Intelligence and Machine Learning — Barcelona, Spain. Listed on the community-reviewed confs.tech dataset."
   }
  ]
 }

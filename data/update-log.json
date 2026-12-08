@@ -74,6 +74,21 @@
    "sources": [
     "confs.tech:6"
    ]
+  },
+  {
+   "at": "2026-12-08T02:24:01.907Z",
+   "trigger": "weekly",
+   "window": {
+    "from": "2026-12-08",
+    "to": "2027-03-10"
+   },
+   "ok": true,
+   "count": 5,
+   "added": 1,
+   "removed": 2,
+   "sources": [
+    "confs.tech:5"
+   ]
   }
  ]
 }
